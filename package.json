@@ -1,0 +1,41 @@
+{
+  "name": "@nebruma/highlightjs",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Nebruma Dark and Light CSS themes for highlight.js.",
+  "publishConfig": {
+    "access": "public"
+  },
+  "style": "./themes/nebruma.css",
+  "exports": {
+    ".": "./themes/nebruma.css",
+    "./dark": "./themes/nebruma-dark.css",
+    "./light": "./themes/nebruma-light.css",
+    "./themes/*": "./themes/*"
+  },
+  "files": [
+    "themes"
+  ],
+  "keywords": [
+    "nebruma",
+    "highlightjs",
+    "highlight.js",
+    "theme",
+    "syntax-highlighting",
+    "css"
+  ],
+  "homepage": "https://nebruma.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nebruma/highlightjs.git"
+  },
+  "author": "Denis Ciccale",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test \"tests/**/*.test.mjs\""
+  },
+  "devDependencies": {
+    "@nebruma/palette": "file:../palette"
+  },
+  "license": "MIT"
+}

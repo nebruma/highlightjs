@@ -1,0 +1,297 @@
+/* Nebruma (auto dark/light) for highlight.js — generated from @nebruma/palette v0.1.0 */
+
+:root,
+[data-nebruma="dark"] {
+  --nebruma-bg: #0d0c16;
+  --nebruma-fg: #e4e2ee;
+  --nebruma-bright: #f7f6fc;
+  --nebruma-sel: #252b4d;
+  --nebruma-line-nr: #4a4462;
+  --nebruma-comment: #857fa2;
+  --nebruma-keyword: #c46cf0;
+  --nebruma-control: #22e6f2;
+  --nebruma-flow: #e57cf8;
+  --nebruma-exception: #ff5c7a;
+  --nebruma-func: #a6adff;
+  --nebruma-type: #ffe57a;
+  --nebruma-param: #ff85c8;
+  --nebruma-string: #74c7ff;
+  --nebruma-escape: #22e6f2;
+  --nebruma-number: #ffc263;
+  --nebruma-constant: #ffc263;
+  --nebruma-property: #6f9bff;
+  --nebruma-builtin: #ff9e64;
+  --nebruma-operator: #b3aecb;
+  --nebruma-punct: #635d7f;
+  --nebruma-variable: #e4e2ee;
+  --nebruma-tag: #c46cf0;
+  --nebruma-attr: #a6adff;
+  --nebruma-meta: #ff85c8;
+  --nebruma-heading: #ffc263;
+  --nebruma-link: #74c7ff;
+  --nebruma-code: #ff9e64;
+  --nebruma-formula: #ffe57a;
+  --nebruma-added: #6cf2b8;
+  --nebruma-added-bg: #1a2c2d;
+  --nebruma-removed: #ff5c7a;
+  --nebruma-removed-bg: #311825;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-nebruma="dark"]) {
+    --nebruma-bg: #f5f3fa;
+    --nebruma-fg: #26213a;
+    --nebruma-bright: #120f1d;
+    --nebruma-sel: #d9dcf2;
+    --nebruma-line-nr: #9f99b4;
+    --nebruma-comment: #625c7d;
+    --nebruma-keyword: #8a2fc2;
+    --nebruma-control: #00727c;
+    --nebruma-flow: #b0249f;
+    --nebruma-exception: #c81a48;
+    --nebruma-func: #6a4cd8;
+    --nebruma-type: #776300;
+    --nebruma-param: #b82a72;
+    --nebruma-string: #0b67a6;
+    --nebruma-escape: #00727c;
+    --nebruma-number: #935c00;
+    --nebruma-constant: #935c00;
+    --nebruma-property: #2f58d0;
+    --nebruma-builtin: #ad4a0c;
+    --nebruma-operator: #4a4560;
+    --nebruma-punct: #8a84a0;
+    --nebruma-variable: #26213a;
+    --nebruma-tag: #8a2fc2;
+    --nebruma-attr: #6a4cd8;
+    --nebruma-meta: #b82a72;
+    --nebruma-heading: #935c00;
+    --nebruma-link: #0b67a6;
+    --nebruma-code: #ad4a0c;
+    --nebruma-formula: #776300;
+    --nebruma-added: #06784f;
+    --nebruma-added-bg: #d4e2e2;
+    --nebruma-removed: #c81a48;
+    --nebruma-removed-bg: #eed2df;
+  }
+}
+
+[data-nebruma="light"] {
+  --nebruma-bg: #f5f3fa;
+  --nebruma-fg: #26213a;
+  --nebruma-bright: #120f1d;
+  --nebruma-sel: #d9dcf2;
+  --nebruma-line-nr: #9f99b4;
+  --nebruma-comment: #625c7d;
+  --nebruma-keyword: #8a2fc2;
+  --nebruma-control: #00727c;
+  --nebruma-flow: #b0249f;
+  --nebruma-exception: #c81a48;
+  --nebruma-func: #6a4cd8;
+  --nebruma-type: #776300;
+  --nebruma-param: #b82a72;
+  --nebruma-string: #0b67a6;
+  --nebruma-escape: #00727c;
+  --nebruma-number: #935c00;
+  --nebruma-constant: #935c00;
+  --nebruma-property: #2f58d0;
+  --nebruma-builtin: #ad4a0c;
+  --nebruma-operator: #4a4560;
+  --nebruma-punct: #8a84a0;
+  --nebruma-variable: #26213a;
+  --nebruma-tag: #8a2fc2;
+  --nebruma-attr: #6a4cd8;
+  --nebruma-meta: #b82a72;
+  --nebruma-heading: #935c00;
+  --nebruma-link: #0b67a6;
+  --nebruma-code: #ad4a0c;
+  --nebruma-formula: #776300;
+  --nebruma-added: #06784f;
+  --nebruma-added-bg: #d4e2e2;
+  --nebruma-removed: #c81a48;
+  --nebruma-removed-bg: #eed2df;
+}
+
+pre code.hljs {
+  display: block;
+  overflow-x: auto;
+  padding: 1em;
+}
+
+code.hljs {
+  padding: 3px 5px;
+}
+
+.hljs {
+  color: var(--nebruma-fg);
+  background: var(--nebruma-bg);
+}
+
+.hljs::selection,
+.hljs ::selection {
+  background: var(--nebruma-sel);
+}
+
+/* Comments (italic) */
+.hljs-comment,
+.hljs-quote {
+  color: var(--nebruma-comment);
+  font-style: italic;
+}
+
+/* Declaration keywords (italic) */
+.hljs-keyword,
+.hljs-meta .hljs-keyword {
+  color: var(--nebruma-keyword);
+  font-style: italic;
+}
+
+/* Functions & methods (upright, not bold) */
+.hljs-title,
+.hljs-title.function_,
+.hljs-title.function_.invoke__,
+.hljs-function .hljs-title {
+  color: var(--nebruma-func);
+  font-weight: normal;
+}
+
+/* Parameters (italic) */
+.hljs-params {
+  color: var(--nebruma-param);
+  font-style: italic;
+}
+
+/* Types, classes & constructors */
+.hljs-type,
+.hljs-title.class_,
+.hljs-title.class_.inherited__,
+.hljs-class .hljs-title {
+  color: var(--nebruma-type);
+}
+
+/* Built-ins & language variables */
+.hljs-built_in,
+.hljs-variable.language_ {
+  color: var(--nebruma-builtin);
+}
+
+/* Strings */
+.hljs-string,
+.hljs-meta .hljs-string {
+  color: var(--nebruma-string);
+}
+
+/* Escapes, regex & template substitutions */
+.hljs-char.escape_,
+.hljs-regexp,
+.hljs-subst {
+  color: var(--nebruma-escape);
+}
+
+/* Numbers & literals */
+.hljs-number,
+.hljs-literal {
+  color: var(--nebruma-number);
+}
+
+/* Constants, symbols & list bullets */
+.hljs-variable.constant_,
+.hljs-symbol,
+.hljs-bullet {
+  color: var(--nebruma-constant);
+}
+
+/* Properties & CSS attributes */
+.hljs-property,
+.hljs-attribute {
+  color: var(--nebruma-property);
+}
+
+/* Tag attributes (italic) */
+.hljs-attr {
+  color: var(--nebruma-attr);
+  font-style: italic;
+}
+
+/* Operators & punctuation */
+.hljs-operator {
+  color: var(--nebruma-operator);
+}
+
+.hljs-punctuation,
+.hljs-tag {
+  color: var(--nebruma-punct);
+}
+
+/* Variables */
+.hljs-variable {
+  color: var(--nebruma-variable);
+}
+
+/* HTML, XML & CSS tags */
+.hljs-name,
+.hljs-selector-tag {
+  color: var(--nebruma-tag);
+}
+
+/* CSS selectors */
+.hljs-selector-id,
+.hljs-selector-class,
+.hljs-selector-attr {
+  color: var(--nebruma-attr);
+}
+
+.hljs-selector-pseudo {
+  color: var(--nebruma-meta);
+}
+
+/* Metadata, annotations, doctags & templates */
+.hljs-meta,
+.hljs-doctag,
+.hljs-template-tag,
+.hljs-template-variable {
+  color: var(--nebruma-meta);
+}
+
+/* Markup */
+.hljs-section {
+  color: var(--nebruma-heading);
+  font-weight: bold;
+}
+
+.hljs-link {
+  color: var(--nebruma-link);
+  text-decoration: underline;
+}
+
+.hljs-code {
+  color: var(--nebruma-code);
+}
+
+.hljs-formula {
+  color: var(--nebruma-formula);
+}
+
+.hljs-emphasis {
+  font-style: italic;
+}
+
+.hljs-strong {
+  color: var(--nebruma-bright);
+  font-weight: bold;
+}
+
+/* Diff */
+.hljs-addition {
+  color: var(--nebruma-added);
+  background-color: var(--nebruma-added-bg);
+}
+
+.hljs-deletion {
+  color: var(--nebruma-removed);
+  background-color: var(--nebruma-removed-bg);
+}
+
+/* Optional line-number plugin support */
+.hljs-ln-numbers {
+  color: var(--nebruma-line-nr);
+}

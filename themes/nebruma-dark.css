@@ -1,0 +1,186 @@
+/* Nebruma Dark for highlight.js — generated from @nebruma/palette v0.1.0 */
+
+pre code.hljs {
+  display: block;
+  overflow-x: auto;
+  padding: 1em;
+}
+
+code.hljs {
+  padding: 3px 5px;
+}
+
+.hljs {
+  color: #e4e2ee;
+  background: #0d0c16;
+}
+
+.hljs::selection,
+.hljs ::selection {
+  background: #252b4d;
+}
+
+/* Comments (italic) */
+.hljs-comment,
+.hljs-quote {
+  color: #857fa2;
+  font-style: italic;
+}
+
+/* Declaration keywords (italic) */
+.hljs-keyword,
+.hljs-meta .hljs-keyword {
+  color: #c46cf0;
+  font-style: italic;
+}
+
+/* Functions & methods (upright, not bold) */
+.hljs-title,
+.hljs-title.function_,
+.hljs-title.function_.invoke__,
+.hljs-function .hljs-title {
+  color: #a6adff;
+  font-weight: normal;
+}
+
+/* Parameters (italic) */
+.hljs-params {
+  color: #ff85c8;
+  font-style: italic;
+}
+
+/* Types, classes & constructors */
+.hljs-type,
+.hljs-title.class_,
+.hljs-title.class_.inherited__,
+.hljs-class .hljs-title {
+  color: #ffe57a;
+}
+
+/* Built-ins & language variables */
+.hljs-built_in,
+.hljs-variable.language_ {
+  color: #ff9e64;
+}
+
+/* Strings */
+.hljs-string,
+.hljs-meta .hljs-string {
+  color: #74c7ff;
+}
+
+/* Escapes, regex & template substitutions */
+.hljs-char.escape_,
+.hljs-regexp,
+.hljs-subst {
+  color: #22e6f2;
+}
+
+/* Numbers & literals */
+.hljs-number,
+.hljs-literal {
+  color: #ffc263;
+}
+
+/* Constants, symbols & list bullets */
+.hljs-variable.constant_,
+.hljs-symbol,
+.hljs-bullet {
+  color: #ffc263;
+}
+
+/* Properties & CSS attributes */
+.hljs-property,
+.hljs-attribute {
+  color: #6f9bff;
+}
+
+/* Tag attributes (italic) */
+.hljs-attr {
+  color: #a6adff;
+  font-style: italic;
+}
+
+/* Operators & punctuation */
+.hljs-operator {
+  color: #b3aecb;
+}
+
+.hljs-punctuation,
+.hljs-tag {
+  color: #635d7f;
+}
+
+/* Variables */
+.hljs-variable {
+  color: #e4e2ee;
+}
+
+/* HTML, XML & CSS tags */
+.hljs-name,
+.hljs-selector-tag {
+  color: #c46cf0;
+}
+
+/* CSS selectors */
+.hljs-selector-id,
+.hljs-selector-class,
+.hljs-selector-attr {
+  color: #a6adff;
+}
+
+.hljs-selector-pseudo {
+  color: #ff85c8;
+}
+
+/* Metadata, annotations, doctags & templates */
+.hljs-meta,
+.hljs-doctag,
+.hljs-template-tag,
+.hljs-template-variable {
+  color: #ff85c8;
+}
+
+/* Markup */
+.hljs-section {
+  color: #ffc263;
+  font-weight: bold;
+}
+
+.hljs-link {
+  color: #74c7ff;
+  text-decoration: underline;
+}
+
+.hljs-code {
+  color: #ff9e64;
+}
+
+.hljs-formula {
+  color: #ffe57a;
+}
+
+.hljs-emphasis {
+  font-style: italic;
+}
+
+.hljs-strong {
+  color: #f7f6fc;
+  font-weight: bold;
+}
+
+/* Diff */
+.hljs-addition {
+  color: #6cf2b8;
+  background-color: #1a2c2d;
+}
+
+.hljs-deletion {
+  color: #ff5c7a;
+  background-color: #311825;
+}
+
+/* Optional line-number plugin support */
+.hljs-ln-numbers {
+  color: #4a4462;
+}
