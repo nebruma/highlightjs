@@ -4,7 +4,7 @@
 
 # Nebruma for highlight.js
 
-A dark, vibrant space colour scheme for [highlight.js](https://highlightjs.org), generated from [`@nebruma/palette`](../palette). Includes standalone dark and light stylesheets plus an adaptive stylesheet that responds to `prefers-color-scheme` and `data-nebruma` overrides.
+A dark, vibrant space colour scheme for [highlight.js](https://highlightjs.org), generated from [`@nebruma/palette`](https://github.com/nebruma/palette). Includes standalone dark and light stylesheets plus an adaptive stylesheet that responds to `prefers-color-scheme` and `data-nebruma` overrides.
 
 | Flavour | Appearance | Stylesheet |
 | --- | --- | --- |
