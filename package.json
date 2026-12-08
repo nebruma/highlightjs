@@ -27,7 +27,7 @@
   "homepage": "https://nebruma.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/nebruma/highlightjs.git"
+    "url": "git+https://github.com/nebruma/highlightjs.git"
   },
   "author": "Denis Ciccale",
   "scripts": {
