@@ -14,7 +14,19 @@ A dark, vibrant space colour scheme for [highlight.js](https://highlightjs.org),
 
 ## Install
 
-Include one of the stylesheets from `themes/` in your HTML or bundler:
+Install the package with npm and import the adaptive stylesheet in your bundler.
+
+```sh
+npm install @nebruma/highlightjs
+```
+
+```js
+import "@nebruma/highlightjs";
+```
+
+For a fixed theme, use `@nebruma/highlightjs/dark` or `@nebruma/highlightjs/light` instead.
+
+For plain HTML, copy the `themes/` directory and link the stylesheet in your document head.
 
 ```html
 <!-- Automatic dark/light switching (respects prefers-color-scheme) -->
