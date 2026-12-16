@@ -1,4 +1,4 @@
-/* Nebruma (auto dark/light) for highlight.js — generated from @nebruma/palette v0.1.0 */
+/* Nebruma (auto dark/light) for highlight.js — generated from @nebruma/palette v0.1.2 */
 
 :root,
 [data-nebruma="dark"] {
@@ -40,75 +40,75 @@
 @media (prefers-color-scheme: light) {
   :root:not([data-nebruma="dark"]) {
     --nebruma-bg: #f5f3fa;
-    --nebruma-fg: #26213a;
+    --nebruma-fg: #1e1831;
     --nebruma-bright: #120f1d;
     --nebruma-sel: #d9dcf2;
-    --nebruma-line-nr: #9f99b4;
-    --nebruma-comment: #625c7d;
-    --nebruma-keyword: #8a2fc2;
-    --nebruma-control: #00727c;
-    --nebruma-flow: #b0249f;
-    --nebruma-exception: #c81a48;
-    --nebruma-func: #6a4cd8;
-    --nebruma-type: #776300;
-    --nebruma-param: #b82a72;
-    --nebruma-string: #0b67a6;
-    --nebruma-escape: #00727c;
-    --nebruma-number: #935c00;
-    --nebruma-constant: #935c00;
-    --nebruma-property: #2f58d0;
-    --nebruma-builtin: #ad4a0c;
-    --nebruma-operator: #4a4560;
-    --nebruma-punct: #8a84a0;
-    --nebruma-variable: #26213a;
-    --nebruma-tag: #8a2fc2;
-    --nebruma-attr: #6a4cd8;
-    --nebruma-meta: #b82a72;
-    --nebruma-heading: #935c00;
-    --nebruma-link: #0b67a6;
-    --nebruma-code: #ad4a0c;
-    --nebruma-formula: #776300;
-    --nebruma-added: #06784f;
-    --nebruma-added-bg: #d4e2e2;
-    --nebruma-removed: #c81a48;
-    --nebruma-removed-bg: #eed2df;
+    --nebruma-line-nr: #908aa4;
+    --nebruma-comment: #5e5879;
+    --nebruma-keyword: #8716c3;
+    --nebruma-control: #086d77;
+    --nebruma-flow: #aa0299;
+    --nebruma-exception: #ba033f;
+    --nebruma-func: #6447bc;
+    --nebruma-type: #756101;
+    --nebruma-param: #b4036b;
+    --nebruma-string: #02609e;
+    --nebruma-escape: #086d77;
+    --nebruma-number: #8b5704;
+    --nebruma-constant: #8b5704;
+    --nebruma-property: #1249d3;
+    --nebruma-builtin: #a64402;
+    --nebruma-operator: #3d3853;
+    --nebruma-punct: #7a7490;
+    --nebruma-variable: #1e1831;
+    --nebruma-tag: #8716c3;
+    --nebruma-attr: #6447bc;
+    --nebruma-meta: #b4036b;
+    --nebruma-heading: #8b5704;
+    --nebruma-link: #02609e;
+    --nebruma-code: #a64402;
+    --nebruma-formula: #756101;
+    --nebruma-added: #03714a;
+    --nebruma-added-bg: #d3e1e1;
+    --nebruma-removed: #ba033f;
+    --nebruma-removed-bg: #eccfde;
   }
 }
 
 [data-nebruma="light"] {
   --nebruma-bg: #f5f3fa;
-  --nebruma-fg: #26213a;
+  --nebruma-fg: #1e1831;
   --nebruma-bright: #120f1d;
   --nebruma-sel: #d9dcf2;
-  --nebruma-line-nr: #9f99b4;
-  --nebruma-comment: #625c7d;
-  --nebruma-keyword: #8a2fc2;
-  --nebruma-control: #00727c;
-  --nebruma-flow: #b0249f;
-  --nebruma-exception: #c81a48;
-  --nebruma-func: #6a4cd8;
-  --nebruma-type: #776300;
-  --nebruma-param: #b82a72;
-  --nebruma-string: #0b67a6;
-  --nebruma-escape: #00727c;
-  --nebruma-number: #935c00;
-  --nebruma-constant: #935c00;
-  --nebruma-property: #2f58d0;
-  --nebruma-builtin: #ad4a0c;
-  --nebruma-operator: #4a4560;
-  --nebruma-punct: #8a84a0;
-  --nebruma-variable: #26213a;
-  --nebruma-tag: #8a2fc2;
-  --nebruma-attr: #6a4cd8;
-  --nebruma-meta: #b82a72;
-  --nebruma-heading: #935c00;
-  --nebruma-link: #0b67a6;
-  --nebruma-code: #ad4a0c;
-  --nebruma-formula: #776300;
-  --nebruma-added: #06784f;
-  --nebruma-added-bg: #d4e2e2;
-  --nebruma-removed: #c81a48;
-  --nebruma-removed-bg: #eed2df;
+  --nebruma-line-nr: #908aa4;
+  --nebruma-comment: #5e5879;
+  --nebruma-keyword: #8716c3;
+  --nebruma-control: #086d77;
+  --nebruma-flow: #aa0299;
+  --nebruma-exception: #ba033f;
+  --nebruma-func: #6447bc;
+  --nebruma-type: #756101;
+  --nebruma-param: #b4036b;
+  --nebruma-string: #02609e;
+  --nebruma-escape: #086d77;
+  --nebruma-number: #8b5704;
+  --nebruma-constant: #8b5704;
+  --nebruma-property: #1249d3;
+  --nebruma-builtin: #a64402;
+  --nebruma-operator: #3d3853;
+  --nebruma-punct: #7a7490;
+  --nebruma-variable: #1e1831;
+  --nebruma-tag: #8716c3;
+  --nebruma-attr: #6447bc;
+  --nebruma-meta: #b4036b;
+  --nebruma-heading: #8b5704;
+  --nebruma-link: #02609e;
+  --nebruma-code: #a64402;
+  --nebruma-formula: #756101;
+  --nebruma-added: #03714a;
+  --nebruma-added-bg: #d3e1e1;
+  --nebruma-removed: #ba033f;
+  --nebruma-removed-bg: #eccfde;
 }
 
 pre code.hljs {

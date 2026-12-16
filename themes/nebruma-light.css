@@ -1,4 +1,4 @@
-/* Nebruma Light for highlight.js — generated from @nebruma/palette v0.1.0 */
+/* Nebruma Light for highlight.js — generated from @nebruma/palette v0.1.2 */
 
 pre code.hljs {
   display: block;
@@ -11,7 +11,7 @@ code.hljs {
 }
 
 .hljs {
-  color: #26213a;
+  color: #1e1831;
   background: #f5f3fa;
 }
 
@@ -23,14 +23,14 @@ code.hljs {
 /* Comments (italic) */
 .hljs-comment,
 .hljs-quote {
-  color: #625c7d;
+  color: #5e5879;
   font-style: italic;
 }
 
 /* Declaration keywords (italic) */
 .hljs-keyword,
 .hljs-meta .hljs-keyword {
-  color: #8a2fc2;
+  color: #8716c3;
   font-style: italic;
 }
 
@@ -39,13 +39,13 @@ code.hljs {
 .hljs-title.function_,
 .hljs-title.function_.invoke__,
 .hljs-function .hljs-title {
-  color: #6a4cd8;
+  color: #6447bc;
   font-weight: normal;
 }
 
 /* Parameters (italic) */
 .hljs-params {
-  color: #b82a72;
+  color: #b4036b;
   font-style: italic;
 }
 
@@ -54,83 +54,83 @@ code.hljs {
 .hljs-title.class_,
 .hljs-title.class_.inherited__,
 .hljs-class .hljs-title {
-  color: #776300;
+  color: #756101;
 }
 
 /* Built-ins & language variables */
 .hljs-built_in,
 .hljs-variable.language_ {
-  color: #ad4a0c;
+  color: #a64402;
 }
 
 /* Strings */
 .hljs-string,
 .hljs-meta .hljs-string {
-  color: #0b67a6;
+  color: #02609e;
 }
 
 /* Escapes, regex & template substitutions */
 .hljs-char.escape_,
 .hljs-regexp,
 .hljs-subst {
-  color: #00727c;
+  color: #086d77;
 }
 
 /* Numbers & literals */
 .hljs-number,
 .hljs-literal {
-  color: #935c00;
+  color: #8b5704;
 }
 
 /* Constants, symbols & list bullets */
 .hljs-variable.constant_,
 .hljs-symbol,
 .hljs-bullet {
-  color: #935c00;
+  color: #8b5704;
 }
 
 /* Properties & CSS attributes */
 .hljs-property,
 .hljs-attribute {
-  color: #2f58d0;
+  color: #1249d3;
 }
 
 /* Tag attributes (italic) */
 .hljs-attr {
-  color: #6a4cd8;
+  color: #6447bc;
   font-style: italic;
 }
 
 /* Operators & punctuation */
 .hljs-operator {
-  color: #4a4560;
+  color: #3d3853;
 }
 
 .hljs-punctuation,
 .hljs-tag {
-  color: #8a84a0;
+  color: #7a7490;
 }
 
 /* Variables */
 .hljs-variable {
-  color: #26213a;
+  color: #1e1831;
 }
 
 /* HTML, XML & CSS tags */
 .hljs-name,
 .hljs-selector-tag {
-  color: #8a2fc2;
+  color: #8716c3;
 }
 
 /* CSS selectors */
 .hljs-selector-id,
 .hljs-selector-class,
 .hljs-selector-attr {
-  color: #6a4cd8;
+  color: #6447bc;
 }
 
 .hljs-selector-pseudo {
-  color: #b82a72;
+  color: #b4036b;
 }
 
 /* Metadata, annotations, doctags & templates */
@@ -138,26 +138,26 @@ code.hljs {
 .hljs-doctag,
 .hljs-template-tag,
 .hljs-template-variable {
-  color: #b82a72;
+  color: #b4036b;
 }
 
 /* Markup */
 .hljs-section {
-  color: #935c00;
+  color: #8b5704;
   font-weight: bold;
 }
 
 .hljs-link {
-  color: #0b67a6;
+  color: #02609e;
   text-decoration: underline;
 }
 
 .hljs-code {
-  color: #ad4a0c;
+  color: #a64402;
 }
 
 .hljs-formula {
-  color: #776300;
+  color: #756101;
 }
 
 .hljs-emphasis {
@@ -171,16 +171,16 @@ code.hljs {
 
 /* Diff */
 .hljs-addition {
-  color: #06784f;
-  background-color: #d4e2e2;
+  color: #03714a;
+  background-color: #d3e1e1;
 }
 
 .hljs-deletion {
-  color: #c81a48;
-  background-color: #eed2df;
+  color: #ba033f;
+  background-color: #eccfde;
 }
 
 /* Optional line-number plugin support */
 .hljs-ln-numbers {
-  color: #9f99b4;
+  color: #908aa4;
 }
